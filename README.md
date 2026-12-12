@@ -43,24 +43,7 @@ Pixel art 2D com visão superior (top-down), visual colorido e elementos inspira
 
 ## Fluxo de telas
 
-```mermaid
-flowchart TD
-    A[Tela inicial] -->|Jogar| B[Seleção de carros e mapas]
-    A --> C[Configuração]
-    A --> D[Ajuda]
-    A --> E[Sair]
-    B -->|Iniciar| F[Tela do jogo]
-    B -->|Voltar| A
-    C -->|Voltar| A
-    D -->|Voltar| A
-    F -->|Pausar| G[Pausa]
-    G -->|Continuar / Voltar| F
-    G -->|Reiniciar| F
-    G -->|Tela inicial| A
-    F -->|Colisão| H[Game Over]
-    H -->|Jogar novamente| F
-    H -->|Tela inicial| A
-```
+![Fluxo de telas](FLUXO%20DE%20TELAS.png)
 
 ### Tela inicial
 
