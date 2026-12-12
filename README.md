@@ -1,4 +1,5 @@
 # Projeto Interface II — Turbo Rush
+Desenvolvido por Rafael Girardi e Marcos Paulo
 
 > **Turbo Rush** é um jogo de corrida arcade infinita em que o jogador controla um carro em uma rodovia movimentada. O objetivo é desviar dos outros veículos, percorrer a maior distância possível e superar seus próprios recordes. A velocidade aumenta progressivamente até o jogador colidir com outro veículo.
 
